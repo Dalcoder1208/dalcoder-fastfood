@@ -1,0 +1,44 @@
+.footer {
+  background: linear-gradient(90deg, #e63946, #ffb703);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1rem;
+  position: relative;
+}
+
+.footer h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer p {
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.footer-links a {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  transform: scale(1.1);
+}
+
+.copy {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
